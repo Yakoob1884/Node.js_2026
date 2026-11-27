@@ -28,6 +28,11 @@ app.get('/blablabla', (req, res) => {
 });
 // The whole thing ^ is a "route"
 
+// server redirect, we already covered client-side
+app.get('/chatterroom', (req, res) => {
+    res.redirect('/blablabla')
+})
+
 
 // How can i send data in a GET request
 // Path variable: /users/1

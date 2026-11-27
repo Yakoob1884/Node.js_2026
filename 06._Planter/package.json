@@ -1,0 +1,29 @@
+{
+  "name": "planter",
+  "version": "0.0.1",
+  "description": "Planter assignment - a website for keeping track of plants ",
+  "keywords": [
+    "plants",
+    "plant",
+    "plant",
+    "care",
+    "nurturing",
+    "nature",
+    "sunlight",
+    "watering"
+  ],
+  "license": "MIT",
+  "author": "Bing bong",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "cross-env PORT=80 node app.js",
+    "start-dev": "cross-env PORT=9090 nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}

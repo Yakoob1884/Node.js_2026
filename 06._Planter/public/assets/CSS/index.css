@@ -1,0 +1,30 @@
+#logo {
+    width: 8vw;
+    min-width: 8rem;
+    height: auto;
+}
+
+/*
+nav {
+    height: 15vh;
+}
+
+
+main {
+    min-height: calc(100vh - 25vh);
+}
+
+footer  {
+    height: 5vh;
+}
+    */
+
+body {
+    min-height: 95vh;
+    flex-direction: column;
+    display: flex;
+}
+
+main {
+    flex: 1;
+}
